@@ -90,9 +90,15 @@
     },
     {
       "path": "skills/swarm_pane/SKILL.md",
-      "en": "description: >-\n  What the coordinator writes so the Swarm UI's Overview can show the swarm's\n  goal, its groups of work and a screenshot timeline. Load it before you brief\n  and add the first workers to a swarm.",
-      "zh": "description: >-\n  协调员编写的概览配置，用于在 Swarm UI 总览页展示蜂群目标、\n  工作分组与截图时间线。在向首批工作代理下发简报并加入蜂群前加载。",
+      "en": "description: >-\n  ONLY for the coordinator of an active /swarm session. What the coordinator\n  writes so the Swarm UI's Overview can show the swarm's goal, its groups of\n  work and a screenshot timeline; load it before you brief and add the first\n  workers. Outside /swarm, do not load this.",
+      "zh": "description: >-\n  仅限活跃 /swarm 会话的协调员使用。用于编写 Swarm UI 总览页展示的蜂群目标、\n  工作分组与截图时间线；在向首批工作代理下发简报并加入前加载。\n  非 /swarm 场景请勿加载。",
       "context": "/swarm_pane 右侧说明"
+    },
+    {
+      "path": "skills/conversations/SKILL.md",
+      "en": "description: >-\n  Manage local Antigravity conversations programmatically over HTTP+JSON:\n  create a new conversation (with an optional initial prompt), list\n  conversations, read conversation metadata and run state, rename, archive,\n  pin, star, tag, or group conversations, and delete conversations. Use when\n  the user asks to list, rename, pin, star, archive, delete, or start\n  conversations, including the current one, or when a script, plugin, or\n  automation needs to manage conversations outside of subagent tool calls.",
+      "zh": "description: >-\n  通过 HTTP+JSON 以编程方式管理本地 Antigravity 对话：创建新对话（可选初始提示）、\n  列出对话、读取对话元数据与运行状态，以及重命名、归档、置顶、星标、打标签、分组或删除对话。\n  当用户要求列出、重命名、置顶、星标、归档、删除或发起对话（含当前对话），\n  或脚本、插件与自动化需在子代理工具调用之外管理对话时使用。",
+      "context": "/conversations 右侧说明"
     }
   ]
 }
