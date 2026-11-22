@@ -290,6 +290,12 @@
       "context": "/settings 动画速度标签"
     },
     {
+      "offset": "0x03c9cb5f",
+      "en": "Queued Messages",
+      "zh": "排队消息",
+      "context": "/settings 排队消息标签"
+    },
+    {
       "offset": "0x03c9cb6e",
       "en": "always proceeds",
       "zh": "始终继续",
@@ -524,6 +530,18 @@
       "context": "/agents 命令说明"
     },
     {
+      "offset": "0x03d7c1c1",
+      "en": "Editor Mode › Insert First",
+      "zh": "编辑态 › 默认插入",
+      "context": "/settings Vim 默认插入标签"
+    },
+    {
+      "offset": "0x03d7c1dd",
+      "en": "Conversation Picker Grouping",
+      "zh": "对话选择器分组",
+      "context": "/settings 对话选择器分组标签"
+    },
+    {
       "offset": "0x03d91c90",
       "en": "Show release notes and changes",
       "zh": "显示发行说明和变更",
@@ -576,6 +594,12 @@
       "en": "Toggle custom terminal window title",
       "zh": "切换自定义终端标题",
       "context": "/title 命令说明"
+    },
+    {
+      "offset": "0x03dbfc98",
+      "en": "Queue until after the current turn.",
+      "zh": "排队至本轮结束后发送。",
+      "context": "/settings 排队消息 Queue 选项说明"
     },
     {
       "offset": "0x03dc47ef",
@@ -698,6 +722,18 @@
       "context": "/diff 命令说明"
     },
     {
+      "offset": "0x03df9107",
+      "en": "Configure when follow-up messages are sent.",
+      "zh": "配置后续消息的发送时机。",
+      "context": "/settings 排队消息说明"
+    },
+    {
+      "offset": "0x03df9132",
+      "en": "Show a single flat, most-recent-first list.",
+      "zh": "按最近时间平铺显示单一列表。",
+      "context": "/settings 对话选择器平铺列表选项说明"
+    },
+    {
       "offset": "0x03df9188",
       "en": "⚠ terminal %q does not support alt screen",
       "zh": "⚠ 终端 %q 不支持全屏",
@@ -732,6 +768,12 @@
       "en": "Submit qualitative feedback to improve the agent",
       "zh": "提交体验反馈，帮助改进代理",
       "context": "/feedback 命令说明"
+    },
+    {
+      "offset": "0x03e1e097",
+      "en": "Start the Agent Client Protocol (ACP) stdio server",
+      "zh": "启动 Agent Client Protocol (ACP) stdio 服务器",
+      "context": "CLI acp 子命令说明"
     },
     {
       "offset": "0x03e1e0c9",
@@ -798,6 +840,12 @@
       "en": "Show the swarm's members and recent message board posts",
       "zh": "显示蜂群成员与最近的留言板帖子",
       "context": "/swarmboardlive 命令说明"
+    },
+    {
+      "offset": "0x03e36eec",
+      "en": "Group conversations under the workspace they belong to.",
+      "zh": "按所属工作区分组显示对话。",
+      "context": "/settings 对话选择器按工作区分组选项说明"
     },
     {
       "offset": "0x03e39299",
@@ -920,6 +968,24 @@
       "context": "/settings 通知说明"
     },
     {
+      "offset": "0x03e6d68f",
+      "en": "Send into the current turn; the agent reads it after its current step.",
+      "zh": "立即发入当前轮次，代理将在当前步骤后读取。",
+      "context": "/settings 排队消息立即发送选项说明"
+    },
+    {
+      "offset": "0x03e70860",
+      "en": "Shows every tool call, command, and thought in full as the agent works.",
+      "zh": "完整展示每次工具调用、命令与思考过程。",
+      "context": "/settings 详细度 high 选项说明"
+    },
+    {
+      "offset": "0x03e71d74",
+      "en": "Reasoning effort for the current CLI session (low|medium|high|xhigh|max)",
+      "zh": "当前 CLI 会话的推理强度 (low|medium|high|xhigh|max)",
+      "context": "CLI --effort 参数帮助说明"
+    },
+    {
       "offset": "0x03e73634",
       "en": "Controls whether terminal commands require your approval before running.",
       "zh": "控制终端命令运行前是否需要你的批准。",
@@ -968,10 +1034,22 @@
       "context": "/settings 遥测说明"
     },
     {
+      "offset": "0x03e90eff",
+      "en": "Shows only agent responses and collapses tool activity into a compact token usage summary.",
+      "zh": "仅显示代理回复，将工具活动折叠为精简的 token 用量摘要。",
+      "context": "/settings 详细度 low 选项说明"
+    },
+    {
       "offset": "0x03e98e19",
       "en": "Experimental. Invoke the review agent to audit code changes, surface bugs, and verify correctness.",
       "zh": "实验功能：调用审查代理审计代码变更、排查缺陷并验证正确性。",
       "context": "/review-agent 命令说明"
+    },
+    {
+      "offset": "0x03e9f19c",
+      "en": "Settings for this session only, never saved: a JSON object of settings.json keys, inline or as a file path",
+      "zh": "仅限本次会话的临时设置（不保存）：内联 JSON 对象或 settings.json 键文件路径",
+      "context": "CLI --settings 参数说明"
     },
     {
       "offset": "0x03e9f768",
@@ -980,10 +1058,22 @@
       "context": "/fork 命令说明"
     },
     {
+      "offset": "0x03ea0309",
+      "en": "Groups related tool calls and thoughts into concise summaries while keeping commands and responses visible.",
+      "zh": "将相关工具调用与思考归纳为精简摘要，同时保留命令和回复可见。",
+      "context": "/settings 详细度 medium 选项说明"
+    },
+    {
       "offset": "0x03ea1cb7",
       "en": "Copy the last planner response to the clipboard, the n-th with '/copy n', or the /btw answer with '/copy btw'",
       "zh": "将最近规划回复复制到剪贴板；用 '/copy n' 复制第 n 条，用 '/copy btw' 复制 /btw 回复",
       "context": "/copy 命令说明"
+    },
+    {
+      "offset": "0x03eaf4da",
+      "en": "How the /resume picker organizes conversations. Press ctrl+f in the picker to switch view for one session without changing this.",
+      "zh": "/resume 选择器组织对话的方式。在选择器中按 ctrl+f 可临时切换本次视图而不改动此设置。",
+      "context": "/settings 对话选择器分组说明"
     },
     {
       "offset": "0x03eb3656",
@@ -996,6 +1086,18 @@
       "en": "'default': standard behavior. 'accept-edits': auto-approve file edits, prompt for commands. 'plan': research and plan without making changes",
       "zh": "'default': 标准行为；'accept-edits': 自动批准文件编辑，命令仍需确认；'plan': 只调研规划，不作改动",
       "context": "/settings 代理模式说明"
+    },
+    {
+      "offset": "0x03eb5a79",
+      "en": "Only applies when Editor Mode is set to Vim (no effect in Default mode). When on, Vim editing starts in Insert mode and a bare Enter submits.",
+      "zh": "仅在编辑态设为 Vim 时生效（Default 模式下无效）。开启后，Vim 编辑默认进入插入模式，直接按 Enter 提交。",
+      "context": "/settings Vim 默认插入说明"
+    },
+    {
+      "offset": "0x03ebdcc6",
+      "en": "Run this session's conversations using remote agents; --project then names a remote project by ID or name, otherwise they open in this machine's default remote project",
+      "zh": "使用远程代理运行本次会话的对话；配合 --project 按 ID 或名称指定远程项目，否则在本机默认远程项目中打开",
+      "context": "CLI --remote-agent 参数说明"
     },
     {
       "offset": "0x03ebef31",

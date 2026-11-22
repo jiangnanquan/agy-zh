@@ -149,12 +149,15 @@ class ManifestContractTests(unittest.TestCase):
             "Animation Speed",
             "Artifact Review",
             "Color Scheme",
+            "Conversation Picker Grouping",
             "Copy on Select",
             "Editor",
             "Editor Mode",
+            "Editor Mode › Insert First",
             "Enable Telemetry",
             "Non-Workspace Access",
             "Notifications",
+            "Queued Messages",
             "Rendering Mode",
             "Sandbox Mode",
             "Show Active Tasks",
@@ -172,7 +175,7 @@ class ManifestContractTests(unittest.TestCase):
         }
 
         self.assertTrue(labels.issubset(settings_items))
-        self.assertEqual(len(descriptions), 17)
+        self.assertEqual(len(descriptions), 27)
         self.assertIn("asks for review", settings_items)
         self.assertIn("native terminal (inline)", settings_items)
         self.assertIn("Save", settings_items)
@@ -205,6 +208,8 @@ class ManifestContractTests(unittest.TestCase):
         self.assertIn("/compact 命令说明", contexts)
         self.assertIn("/swarm (native_swarm) 技能说明", contexts)
         self.assertIn("/swarm_pane 技能说明", contexts)
+        self.assertIn("/conversations 技能说明", contexts)
+        self.assertIn("/thinking 命令说明", contexts)
 
         skill_manifest = json.loads((ROOT / "i18n" / "skill-translations.json").read_text())
         skill_paths = {item["path"] for item in skill_manifest["patches"]}
@@ -213,6 +218,7 @@ class ManifestContractTests(unittest.TestCase):
         self.assertIn("skills/permissioned-github/SKILL.md", skill_paths)
         self.assertIn("skills/native_swarm/SKILL.md", skill_paths)
         self.assertIn("skills/swarm_pane/SKILL.md", skill_paths)
+        self.assertIn("skills/conversations/SKILL.md", skill_paths)
 
     def test_usage_client_surface_is_covered_without_server_payloads(self) -> None:
         manifest = json.loads((ROOT / "i18n" / "binary-translations.json").read_text())
