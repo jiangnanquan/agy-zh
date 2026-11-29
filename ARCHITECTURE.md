@@ -133,6 +133,7 @@ render.StatusMarker         — 状态标记
 render.RenderSubagentItem   — 子代理条目渲染
 render.RenderTaskItem       — 任务条目渲染
 render.FormatTime           — 时间格式化
+model.scrollPanelHints      — `/usage` 等滚动面板底部提示组（Top/Page/Scroll/Bottom/Close）
 ```
 
 ### 当前实现：版本锁定的精确偏移替换
@@ -159,6 +160,14 @@ macOS 直接 `SIGKILL`（退出码 137）。
 只接受在新原件中唯一命中的重定位结果。它不使用“第 N 次出现”作为证据；无法唯一确认的
 条目和新增/变更内置 Skill 会进入 `.upgrade/` 的短报告。`auto_update.sh` 仅在待审项为零
 时继续测试和安装，因此绝大多数未变化文案可以零 AI 继承，AI 只读取真正的差异。
+
+短词（`Page`、`Close`、`Save` 一类 4–6 字节标签）在 Go 的字符串池中彼此紧邻且无分隔符，
+仅靠左右字节上下文常常无法唯一命中。此时按第 2 条回到反汇编：先用
+`go run scripts/go_func_ranges.go <binary> scrollPanel` 取 `model.scrollPanelHints` 的
+地址范围，再用 `llvm-objdump --start-address/--stop-address` 取该函数内的 ADRP+ADD 对，
+逐个读出目标地址与紧随其后的长度立即数。长度与标签一致（例如 `Page` 为 4、`Close` 为 5）
+才能证明该地址是一个独立字符串，而不是相邻长字符串的尾部；同一地址若被多处引用，
+须确认各处传入的长度都相同。1.5.20 的 `Page`/`Close` 即以此方式确证后写入清单。
 
 斜杠菜单中的普通命令说明来自二进制；`agy-customizations`、
 `antigravity-guide` 和 `migrate-workflows` 等系统 Skill 则从
