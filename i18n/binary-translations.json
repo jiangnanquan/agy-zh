@@ -1118,6 +1118,12 @@
       "context": "CLI --input-format 参数说明"
     },
     {
+      "offset": "0x03eacb60",
+      "en": "'default': standard behavior. 'accept-edits': auto-approve file edits, prompt for commands. 'auto': auto-approve edits and safe commands, prompt on irreversible actions. 'plan': research and plan without making changes",
+      "zh": "'default': 标准行为；'accept-edits': 自动批准文件编辑，命令仍需确认；'auto': 自动批准编辑与安全命令，不可逆操作仍需确认；'plan': 只调研规划，不作改动",
+      "context": "/settings 代理模式说明（含 auto 分支）"
+    },
+    {
       "offset": "0x03eb2eae",
       "en": "Specifies Agent's behavior when asking for review on artifacts. 'always proceeds': Agent never asks (maximizes autonomy, risk of unsafe content). 'agent decides': Agent decides based on complexity. 'asks for review': Agent always asks for review.",
       "zh": "指定代理请求产物审查的方式。'always proceeds': 从不询问（自主性最高，存在不安全内容风险）；'agent decides': 代理按复杂度决定；'asks for review': 始终请求审查。",
