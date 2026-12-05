@@ -149,6 +149,8 @@ class ManifestContractTests(unittest.TestCase):
             "Animation Speed",
             "Artifact Review",
             "Color Scheme",
+            "Color Scheme › Dark",
+            "Color Scheme › Light",
             "Conversation Picker Grouping",
             "Copy on Select",
             "Editor",
@@ -175,7 +177,7 @@ class ManifestContractTests(unittest.TestCase):
         }
 
         self.assertTrue(labels.issubset(settings_items))
-        self.assertEqual(len(descriptions), 27)
+        self.assertEqual(len(descriptions), 31)
         self.assertIn("asks for review", settings_items)
         self.assertIn("native terminal (inline)", settings_items)
         self.assertIn("Save", settings_items)
@@ -210,6 +212,7 @@ class ManifestContractTests(unittest.TestCase):
         self.assertIn("/swarm_pane 技能说明", contexts)
         self.assertIn("/conversations 技能说明", contexts)
         self.assertIn("/thinking 命令说明", contexts)
+        self.assertIn("/theme 命令说明", contexts)
 
         skill_manifest = json.loads((ROOT / "i18n" / "skill-translations.json").read_text())
         skill_paths = {item["path"] for item in skill_manifest["patches"]}
