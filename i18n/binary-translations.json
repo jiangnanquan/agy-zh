@@ -1,1286 +1,1292 @@
 {
   "_meta": {
-    "description": "agy 1.5.25 macOS arm64 精确偏移汉化表",
-    "agy_version": "1.5.25",
+    "description": "agy 1.5.26 macOS arm64 精确偏移汉化表",
+    "agy_version": "1.5.26",
     "platform": "darwin-arm64",
-    "sha256": "da2e790b0ee453a3ad5f2325afacc88d9fc1ff3136e377113ab2edaf15c3edb5",
+    "sha256": "93b6fadddee610cb6f2f2831e561b4f0b5b4c3994776113f53dcb7b963c338a0",
     "signing": "补丁后使用 ad-hoc hardened runtime 签名；原 Google 签名按版本保留",
     "upstream": {
-      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.25-4542227695927296/darwin-arm/cli_mac_arm64.tar.gz",
-      "archive_sha512": "e007426b67a3fbff14bd954c1061cb839b3229562731a5a4968448bddcf4a68c0d6d55e5ed6de0bbf049673e31a4fd3b50522848b6e0c142996ed79352c2e40a",
+      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.26-5842117080252416/darwin-arm/cli_mac_arm64.tar.gz",
+      "archive_sha512": "b284b807fe754bd6bf8902077bf1584cce979553663759337aa2c7e6519ffc5032f004c7a4e87bc63d18e7f885fb8fc5befb720801a12210cdda9c236c0ec162",
       "archive_member": "antigravity",
       "signing_authority": "Authority=Developer ID Application: Google LLC (EQHXZ8M8AV)"
     }
   },
   "patches": [
     {
-      "offset": "0x043798bc",
+      "offset": "0x043cd752",
       "en": "Top",
       "zh": "顶",
       "context": "/usage 顶部跳转提示"
     },
     {
-      "offset": "0x04380d43",
+      "offset": "0x043d4ebb",
       "en": "Save",
       "zh": "存",
       "context": "/settings 保存选项快捷键说明"
     },
     {
-      "offset": "0x04380d53",
+      "offset": "0x043d4eeb",
       "en": "Page",
       "zh": "页",
       "context": "/usage 底部翻页提示"
     },
     {
-      "offset": "0x0438c10b",
+      "offset": "0x043e067b",
       "en": "Close",
       "zh": "关",
       "context": "/usage 底部关闭提示"
     },
     {
-      "offset": "0x0439949a",
+      "offset": "0x043ed279",
       "en": "Cancel",
       "zh": "取消",
       "context": "/settings 取消选项快捷键说明"
     },
     {
-      "offset": "0x04399bcc",
+      "offset": "0x043ed9b1",
       "en": "Scroll",
       "zh": "滚动",
       "context": "/usage 底部滚动提示"
     },
     {
-      "offset": "0x0439a850",
+      "offset": "0x043ef0c1",
       "en": "Bottom",
       "zh": "底部",
       "context": "/usage 底部跳转提示"
     },
     {
-      "offset": "0x0439a89e",
+      "offset": "0x043ef10f",
       "en": "Editor",
       "zh": "编辑",
       "context": "/settings 编辑器标签"
     },
     {
-      "offset": "0x043ad1db",
+      "offset": "0x04401b30",
       "en": "Log out",
       "zh": "登出",
       "context": "/logout 命令说明（位置一）"
     },
     {
-      "offset": "0x043c335c",
+      "offset": "0x044170da",
       "en": "Disabled",
       "zh": "禁用",
       "context": "/usage 禁用状态"
     },
     {
-      "offset": "0x043c4acc",
+      "offset": "0x04418dc2",
       "en": "other...",
       "zh": "其他",
       "context": "/settings 其他编辑器选项"
     },
     {
-      "offset": "0x043c4b04",
+      "offset": "0x04418dfa",
       "en": "Complete",
       "zh": "补全",
       "context": "补全快捷键提示"
     },
     {
-      "offset": "0x043c4b4c",
+      "offset": "0x04418e42",
       "en": "Navigate",
       "zh": "导航",
       "context": "导航快捷键提示"
     },
     {
-      "offset": "0x043c4c74",
+      "offset": "0x04418f8a",
       "en": "Settings",
       "zh": "设置",
       "context": "/settings 面板标题"
     },
     {
-      "offset": "0x043dd381",
+      "offset": "0x0443159a",
       "en": "Show Tips",
       "zh": "提示",
       "context": "/settings 显示提示标签"
     },
     {
-      "offset": "0x043dd38a",
+      "offset": "0x044315a3",
       "en": "Verbosity",
       "zh": "详细度",
       "context": "/settings 详细度标签"
     },
     {
-      "offset": "0x043f56bc",
+      "offset": "0x044493bc",
       "en": "Update CLI",
       "zh": "更新 CLI",
       "context": "CLI update 子命令说明"
     },
     {
-      "offset": "0x043f7392",
+      "offset": "0x0444b4fc",
       "en": "Search:",
       "zh": "搜索:",
       "context": "/settings 搜索标签"
     },
     {
-      "offset": "0x043f757a",
+      "offset": "0x0444b6da",
       "en": "Agent Mode",
       "zh": "代理",
       "context": "/settings 代理模式标签"
     },
     {
-      "offset": "0x043f7599",
+      "offset": "0x0444b6f9",
       "en": "(current)",
       "zh": "当前",
       "context": "/settings 选项当前值标记"
     },
     {
-      "offset": "0x044130ff",
+      "offset": "0x044671fa",
       "en": "Account:",
       "zh": "账户:",
       "context": "/usage 账户标签"
     },
     {
-      "offset": "0x04413113",
+      "offset": "0x0446720e",
       "en": "Editor Mode",
       "zh": "编辑态",
       "context": "/settings 编辑器模式标签"
     },
     {
-      "offset": "0x044131c3",
+      "offset": "0x044672c9",
       "en": "Thinking...",
       "zh": "思考...",
       "context": "模型思考状态"
     },
     {
-      "offset": "0x0442d651",
+      "offset": "0x044812d4",
       "en": "Reading file",
       "zh": "读取文件",
       "context": "读取工具状态"
     },
     {
-      "offset": "0x0442d6b1",
+      "offset": "0x04481334",
       "en": "Pending edit",
       "zh": "待编辑",
       "context": "编辑等待状态"
     },
     {
-      "offset": "0x0442ed91",
+      "offset": "0x04482de0",
       "en": "Exit the CLI",
       "zh": "退出 CLI",
       "context": "/exit 命令说明"
     },
     {
-      "offset": "0x0442eed7",
+      "offset": "0x04482f3e",
       "en": "No results",
       "zh": "无结果",
       "context": "空搜索结果"
     },
     {
-      "offset": "0x0442eee1",
+      "offset": "0x04482f48",
       "en": "System files",
       "zh": "系统文件",
       "context": "系统文件分组"
     },
     {
-      "offset": "0x0442eeed",
+      "offset": "0x04482f54",
       "en": "No steps yet",
       "zh": "暂无步骤",
       "context": "空步骤列表"
     },
     {
-      "offset": "0x0442eef9",
+      "offset": "0x04482f60",
       "en": "System tools",
       "zh": "系统工具",
       "context": "系统工具分组"
     },
     {
-      "offset": "0x0442f0fd",
+      "offset": "0x04483164",
       "en": "Color Scheme",
       "zh": "配色方案",
       "context": "/settings 配色方案标签"
     },
     {
-      "offset": "0x0442f15d",
+      "offset": "0x044831c4",
       "en": "Yes, approve",
       "zh": "是，批准",
       "context": "权限确认选项"
     },
     {
-      "offset": "0x0442f1c9",
+      "offset": "0x04483230",
       "en": "Sandbox Mode",
       "zh": "沙箱模式",
       "context": "/settings 沙箱模式标签"
     },
     {
-      "offset": "0x04446ef5",
+      "offset": "0x0449ab60",
       "en": "Editing files",
       "zh": "编辑文件",
       "context": "文件编辑工具状态"
     },
     {
-      "offset": "0x044488a7",
+      "offset": "0x0449c97d",
       "en": "MODEL CREDITS",
       "zh": "模型点数",
       "context": "/usage 模型点数标题"
     },
     {
-      "offset": "0x044488b4",
+      "offset": "0x0449c98a",
       "en": "Refreshes in",
       "zh": "距刷新",
       "context": "/usage 单独刷新提示"
     },
     {
-      "offset": "0x044488ce",
+      "offset": "0x0449c9a4",
       "en": "Notifications",
       "zh": "通知",
       "context": "/settings 通知标签"
     },
     {
-      "offset": "0x044488db",
+      "offset": "0x0449c9b1",
       "en": "agent decides",
       "zh": "代理决定",
       "context": "/settings 产物审查选项"
     },
     {
-      "offset": "0x04460e7f",
+      "offset": "0x044b50a2",
       "en": "Use AI Credits",
       "zh": "AI 点数",
       "context": "/settings AI 点数标签"
     },
     {
-      "offset": "0x04460ed3",
+      "offset": "0x044b50f6",
       "en": "Rendering Mode",
       "zh": "渲染模式",
       "context": "/settings 渲染模式标签"
     },
     {
-      "offset": "0x04460ee1",
+      "offset": "0x044b5104",
       "en": "Copy on Select",
       "zh": "选择复制",
       "context": "/settings 选择复制标签"
     },
     {
-      "offset": "0x0447594c",
+      "offset": "0x044c9677",
       "en": "Tool Permission",
       "zh": "工具权限",
       "context": "/settings 工具权限标签"
     },
     {
-      "offset": "0x04477689",
+      "offset": "0x044cb972",
       "en": "Quota available",
       "zh": "额度可用",
       "context": "/usage 额度可用状态"
     },
     {
-      "offset": "0x04477698",
+      "offset": "0x044cb981",
       "en": "Quota exhausted",
       "zh": "额度耗尽",
       "context": "/usage 额度耗尽状态"
     },
     {
-      "offset": "0x044776a7",
+      "offset": "0x044cb990",
       "en": "Artifact Review",
       "zh": "产物审查",
       "context": "/settings 产物审查标签"
     },
     {
-      "offset": "0x044776b6",
+      "offset": "0x044cb99f",
       "en": "Animation Speed",
       "zh": "动画速度",
       "context": "/settings 动画速度标签"
     },
     {
-      "offset": "0x044776c5",
+      "offset": "0x044cb9ae",
       "en": "Queued Messages",
       "zh": "排队消息",
       "context": "/settings 排队消息标签"
     },
     {
-      "offset": "0x044776d4",
+      "offset": "0x044cb9bd",
       "en": "always proceeds",
       "zh": "始终继续",
       "context": "/settings 产物审查选项"
     },
     {
-      "offset": "0x044776e3",
+      "offset": "0x044cb9cc",
       "en": "asks for review",
       "zh": "请求审查",
       "context": "/settings 产物审查选项"
     },
     {
-      "offset": "0x04488966",
+      "offset": "0x044dc727",
       "en": "Log out",
       "zh": "登出",
       "context": "/logout 命令说明（位置三）"
     },
     {
-      "offset": "0x0448acb5",
+      "offset": "0x044dea49",
       "en": "Alias for plugin",
       "zh": "plugin 的别名",
       "context": "CLI plugins 子命令说明"
     },
     {
-      "offset": "0x0448d7d5",
+      "offset": "0x044e1a69",
       "en": "Enable Telemetry",
       "zh": "启用遥测",
       "context": "/settings 遥测标签"
     },
     {
-      "offset": "0x0449fad9",
+      "offset": "0x044f386d",
       "en": "Alias for --print",
       "zh": "--print 的别名",
       "context": "CLI --prompt 参数说明"
     },
     {
-      "offset": "0x044a2735",
+      "offset": "0x044f68d6",
       "en": "type to filter...",
       "zh": "输入筛选...",
       "context": "/settings 搜索输入提示"
     },
     {
-      "offset": "0x044a2746",
+      "offset": "0x044f68e7",
       "en": "Clear Search/Exit",
       "zh": "清除/退出",
       "context": "/settings 清除搜索或退出快捷键说明"
     },
     {
-      "offset": "0x044a27f0",
+      "offset": "0x044f6991",
       "en": "Show Active Tasks",
       "zh": "显示任务",
       "context": "/settings 显示活跃任务标签"
     },
     {
-      "offset": "0x044b5da9",
+      "offset": "0x0450a011",
       "en": "Manage MCP servers",
       "zh": "MCP 服务管理",
       "context": "/mcp 命令说明"
     },
     {
-      "offset": "0x044b610d",
+      "offset": "0x0450a375",
       "en": "Models & Quota",
       "zh": "模型额度",
       "context": "/usage 页面标题"
     },
     {
-      "offset": "0x044c940b",
+      "offset": "0x0451d65c",
       "en": "Open settings panel",
       "zh": "打开设置面板",
       "context": "/config 命令说明"
     },
     {
-      "offset": "0x044d96f8",
+      "offset": "0x0452d605",
       "en": "Non-Workspace Access",
       "zh": "工作区外访问",
       "context": "/settings 工作区外访问标签"
     },
     {
-      "offset": "0x044dc060",
+      "offset": "0x0453023d",
       "en": "Show Feedback Survey",
       "zh": "显示反馈调查",
       "context": "/settings 显示反馈调查标签"
     },
     {
-      "offset": "0x044dc074",
+      "offset": "0x04530251",
       "en": "Show feedback survey",
       "zh": "显示反馈调查",
       "context": "/settings 显示反馈调查说明"
     },
     {
-      "offset": "0x044ead88",
+      "offset": "0x0453ec95",
       "en": "List available models",
       "zh": "列出可用模型",
       "context": "CLI models 子命令说明"
     },
     {
-      "offset": "0x044eadc7",
+      "offset": "0x0453ecd4",
       "en": "List available agents",
       "zh": "列出可用代理",
       "context": "CLI agent/agents 子命令说明"
     },
     {
-      "offset": "0x044ee6f4",
+      "offset": "0x045428b6",
       "en": "List available skills",
       "zh": "列出可用技能",
       "context": "/skills 命令说明"
     },
     {
-      "offset": "0x044ee709",
+      "offset": "0x045428cb",
       "en": "Toggle the statusline",
       "zh": "切换状态栏",
       "context": "/statusline 命令说明"
     },
     {
-      "offset": "0x044ee733",
+      "offset": "0x045428f5",
       "en": "View background tasks",
       "zh": "查看后台任务",
       "context": "/tasks 命令说明"
     },
     {
-      "offset": "0x044ee97f",
+      "offset": "0x04542b80",
       "en": "Color Scheme › Dark",
       "zh": "配色 › 深色",
       "context": "/settings 自适应深色方案标签"
     },
     {
-      "offset": "0x04503d5e",
+      "offset": "0x04557ee4",
       "en": "Set custom keybindings",
       "zh": "自定义快捷键",
       "context": "/keybindings 命令说明"
     },
     {
-      "offset": "0x04503db6",
+      "offset": "0x04557f3c",
       "en": "View model quota usage",
       "zh": "查看模型额度",
       "context": "/usage 命令说明"
     },
     {
-      "offset": "0x0450404a",
+      "offset": "0x045581fc",
       "en": "Color Scheme › Light",
       "zh": "配色 › 浅色",
       "context": "/settings 自适应浅色方案标签"
     },
     {
-      "offset": "0x045040a2",
+      "offset": "0x04558254",
       "en": "No, reject",
       "zh": "否,拒绝",
       "context": "权限拒绝选项"
     },
     {
-      "offset": "0x0451165d",
+      "offset": "0x04565657",
       "en": "Available subcommands:",
       "zh": "可用子命令：",
       "context": "命令行帮助子命令标题"
     },
     {
-      "offset": "0x045116fd",
+      "offset": "0x045656f7",
       "en": "Short alias for --print",
       "zh": "--print 的短别名",
       "context": "CLI -p 参数说明"
     },
     {
-      "offset": "0x04518620",
+      "offset": "0x0456c887",
       "en": "Manage tool permissions",
       "zh": "管理工具权限",
       "context": "/permissions 命令说明"
     },
     {
-      "offset": "0x04518665",
+      "offset": "0x0456c8cc",
       "en": "full screen (altscreen)",
       "zh": "全屏（altscreen）",
       "context": "/settings 全屏渲染选项"
     },
     {
-      "offset": "0x04527886",
+      "offset": "0x0457b9d2",
       "en": "Set the reasoning effort",
       "zh": "设置推理强度",
       "context": "CLI --effort 参数说明"
     },
     {
-      "offset": "0x045278e6",
+      "offset": "0x0457ba4a",
       "en": "Create and edit projects",
       "zh": "创建与编辑项目",
       "context": "/projects 命令说明"
     },
     {
-      "offset": "0x04527946",
+      "offset": "0x0457baaa",
       "en": "native terminal (inline)",
       "zh": "原生终端（内联）",
       "context": "/settings 原生终端渲染选项"
     },
     {
-      "offset": "0x04527c2e",
+      "offset": "0x0457bdf2",
       "en": "Loading quota summary...",
       "zh": "加载额度概览...",
       "context": "/usage 加载提示"
     },
     {
-      "offset": "0x0453292d",
+      "offset": "0x04586989",
       "en": "Show help for subcommands",
       "zh": "显示子命令帮助",
       "context": "CLI help 子命令说明"
     },
     {
-      "offset": "0x04535ac9",
+      "offset": "0x04589c06",
       "en": "View and review artifacts",
       "zh": "查看并审查产物",
       "context": "/artifact 命令说明（位置一）"
     },
     {
-      "offset": "0x04535de9",
+      "offset": "0x04589fbc",
       "en": "  AI Credit Overages: %s",
       "zh": "  AI 点数超额: %s",
       "context": "/usage AI 点数超额标签"
     },
     {
-      "offset": "0x04540824",
+      "offset": "0x0459492f",
       "en": "Short alias for --continue",
       "zh": "--continue 的短别名",
       "context": "CLI -c 参数说明"
     },
     {
-      "offset": "0x04540858",
+      "offset": "0x04594963",
       "en": "Override CLI log file path",
       "zh": "覆盖 CLI 日志路径",
       "context": "CLI --log-file 参数说明"
     },
     {
-      "offset": "0x04544068",
+      "offset": "0x0459832d",
       "en": "to auto-approve file edits",
       "zh": "自动批准文件编辑",
       "context": "自动批准快捷键提示"
     },
     {
-      "offset": "0x04550cfd",
+      "offset": "0x045a4f9b",
       "en": "Select the CLI color scheme",
       "zh": "选择 CLI 配色方案",
       "context": "/theme 命令说明"
     },
     {
-      "offset": "0x04550efe",
+      "offset": "0x045a51b7",
       "en": "  Available AI Credits: %s",
       "zh": "  可用 AI 点数: %s",
       "context": "/usage 可用 AI 点数标签"
     },
     {
-      "offset": "0x0455d76a",
+      "offset": "0x045b1a2f",
       "en": "List available custom agents",
       "zh": "列出可用自定义代理",
       "context": "/agents 命令说明"
     },
     {
-      "offset": "0x0455da42",
+      "offset": "0x045b1d3f",
       "en": "Editor Mode › Insert First",
       "zh": "编辑态 › 默认插入",
       "context": "/settings Vim 默认插入标签"
     },
     {
-      "offset": "0x0455da5e",
+      "offset": "0x045b1d5b",
       "en": "Conversation Picker Grouping",
       "zh": "对话选择器分组",
       "context": "/settings 对话选择器分组标签"
     },
     {
-      "offset": "0x0457485c",
+      "offset": "0x045c8ce6",
       "en": "Show release notes and changes",
       "zh": "显示发行说明和变更",
       "context": "/changelog 命令说明"
     },
     {
-      "offset": "0x0457f25a",
+      "offset": "0x045d3744",
       "en": "Visualize current context usage",
       "zh": "查看当前上下文用量",
       "context": "/context 命令说明"
     },
     {
-      "offset": "0x0457f2f5",
+      "offset": "0x045d37df",
       "en": "Rename the current conversation",
       "zh": "重命名当前对话",
       "context": "/rename 命令说明"
     },
     {
-      "offset": "0x04585b22",
+      "offset": "0x045d9faf",
       "en": "Show changelog and release notes",
       "zh": "显示更新与发布说明",
       "context": "CLI changelog 子命令说明"
     },
     {
-      "offset": "0x04588f82",
+      "offset": "0x045dd52f",
       "en": "Interview me to align on a plan.",
       "zh": "访谈对齐方案。",
       "context": "/grill-me 技能说明"
     },
     {
-      "offset": "0x045896a2",
+      "offset": "0x045ddc8f",
       "en": "Add a directory to the workspace",
       "zh": "将目录添加到工作区",
       "context": "/add-dir 命令说明（位置一）"
     },
     {
-      "offset": "0x0458f768",
+      "offset": "0x045e3c95",
       "en": "Model for the current CLI session",
       "zh": "当前 CLI 会话的模型",
       "context": "CLI --model 参数说明"
     },
     {
-      "offset": "0x0458f789",
+      "offset": "0x045e3cb6",
       "en": "Agent for the current CLI session",
       "zh": "当前 CLI 会话的代理",
       "context": "CLI --agent 参数说明"
     },
     {
-      "offset": "0x045a5beb",
+      "offset": "0x045fa229",
       "en": "Toggle custom terminal window title",
       "zh": "切换自定义终端标题",
       "context": "/title 命令说明"
     },
     {
-      "offset": "0x045a5df8",
+      "offset": "0x045fa459",
       "en": "Queue until after the current turn.",
       "zh": "排队至本轮结束后发送。",
       "context": "/settings 排队消息 Queue 选项说明"
     },
     {
-      "offset": "0x045aa9dd",
+      "offset": "0x045feff8",
       "en": "Resume a previous conversation by ID",
       "zh": "按 ID 恢复之前的会话",
       "context": "CLI --conversation 参数说明"
     },
     {
-      "offset": "0x045aaa01",
+      "offset": "0x045ff01c",
       "en": "Short alias for --prompt-interactive",
       "zh": "--prompt-interactive 的短别名",
       "context": "CLI -i 参数说明"
     },
     {
-      "offset": "0x045ae5c5",
+      "offset": "0x04602cdc",
+      "en": "Manage cloud credentials and secrets",
+      "zh": "管理云凭据与密钥",
+      "context": "/credentials 命令说明"
+    },
+    {
+      "offset": "0x04602d00",
       "en": "Browse and resume past conversations",
       "zh": "浏览并恢复历史对话",
       "context": "/resume 命令说明"
     },
     {
-      "offset": "0x045ae84d",
+      "offset": "0x04602f88",
       "en": "Speed of the running light animation",
       "zh": "运行指示灯动画速度",
       "context": "/settings 动画速度说明"
     },
     {
-      "offset": "0x045b331e",
+      "offset": "0x04607915",
       "en": "Continue the most recent conversation",
       "zh": "继续最近一次会话",
       "context": "CLI --continue 参数说明"
     },
     {
-      "offset": "0x045b3343",
+      "offset": "0x0460793a",
       "en": "Create a new project for this session",
       "zh": "为当前会话创建新项目",
       "context": "CLI --new-project 参数说明"
     },
     {
-      "offset": "0x045b658f",
+      "offset": "0x0460adb1",
       "en": "Invoke a browser agent for web tasks.",
       "zh": "用浏览器代理处理网页任务",
       "context": "/browser 技能说明"
     },
     {
-      "offset": "0x045bea91",
+      "offset": "0x04613224",
       "en": "Clear conversation and start a new one",
       "zh": "清除对话并新建对话",
       "context": "/clear 命令说明"
     },
     {
-      "offset": "0x045beadd",
+      "offset": "0x04613270",
       "en": "Dictate a prompt using your microphone",
       "zh": "使用麦克风听写提示词",
       "context": "/dictate 命令说明"
     },
     {
-      "offset": "0x045becf1",
+      "offset": "0x04613484",
       "en": "Preferred editor for viewing artifacts",
       "zh": "查看产物的首选编辑器",
       "context": "/settings 编辑器说明"
     },
     {
-      "offset": "0x045bed17",
+      "offset": "0x046134aa",
       "en": "Enables terminal sandbox restrictions.",
       "zh": "启用终端沙箱限制。",
       "context": "/settings 沙箱模式说明"
     },
     {
-      "offset": "0x045c5c7e",
+      "offset": "0x0461a4b2",
       "en": "Plan carefully before executing a task.",
       "zh": "执行任务前先仔细规划。",
       "context": "/plan 技能说明"
     },
     {
-      "offset": "0x045c6332",
+      "offset": "0x0461ab66",
       "en": "Show available commands and keybindings",
       "zh": "显示可用命令和快捷键",
       "context": "/help 命令说明"
     },
     {
-      "offset": "0x045c6359",
+      "offset": "0x0461ab8d",
       "en": "Open a file or view opened/edited files",
       "zh": "打开或查看已编辑文件",
       "context": "/open 命令说明"
     },
     {
-      "offset": "0x045d3b99",
+      "offset": "0x046283ab",
       "en": "View and review artifacts",
       "zh": "查看并审查产物",
       "context": "/artifact 命令说明（位置二）"
     },
     {
-      "offset": "0x045d63cc",
+      "offset": "0x0462ad4f",
       "en": "Rewind conversation to a previous message",
       "zh": "将对话回退到之前的消息",
       "context": "/rewind 命令说明"
     },
     {
-      "offset": "0x045d65b8",
+      "offset": "0x0462af3b",
       "en": "⚠ alt screen unavailable — run ssh -t",
       "zh": "⚠ 全屏不可用 — 请运行 ssh -t",
       "context": "全屏模式不可用提示"
     },
     {
-      "offset": "0x045dd4c2",
+      "offset": "0x04631ef2",
       "en": "Manage hook configurations for tool events",
       "zh": "管理工具事件的钩子配置",
       "context": "/hooks 命令说明"
     },
     {
-      "offset": "0x045e489c",
+      "offset": "0x0463937a",
       "en": "Show remaining G1 credits and purchase link",
       "zh": "显示剩余 G1 点数及购买链接",
       "context": "/credits 命令说明"
     },
     {
-      "offset": "0x045e48c7",
+      "offset": "0x046393a5",
       "en": "View uncommitted changes and per-turn diffs",
       "zh": "查看未提交更改及每轮差异",
       "context": "/diff 命令说明"
     },
     {
-      "offset": "0x045e4aa0",
+      "offset": "0x046395a9",
       "en": "Configure when follow-up messages are sent.",
       "zh": "配置后续消息的发送时机。",
       "context": "/settings 排队消息说明"
     },
     {
-      "offset": "0x045e4acb",
+      "offset": "0x046395d4",
       "en": "Show a single flat, most-recent-first list.",
       "zh": "按最近时间平铺显示单一列表。",
       "context": "/settings 对话选择器平铺列表选项说明"
     },
     {
-      "offset": "0x045e4b21",
+      "offset": "0x0463962a",
       "en": "⚠ terminal %q does not support alt screen",
       "zh": "⚠ 终端 %q 不支持全屏",
       "context": "终端不支持全屏提示"
     },
     {
-      "offset": "0x045eefb4",
+      "offset": "0x04643ae8",
       "en": "Add a directory to the workspace",
       "zh": "将目录添加到工作区",
       "context": "/add-dir 命令说明（位置二）"
     },
     {
-      "offset": "0x045f58a7",
+      "offset": "0x0464a4bc",
       "en": "Configure environment paths and shell settings",
       "zh": "配置环境路径与 shell 设置",
       "context": "CLI install 子命令说明"
     },
     {
-      "offset": "0x045fe81c",
+      "offset": "0x04653519",
       "en": "Show helpful tips while the agent is generating",
       "zh": "代理生成时显示实用提示",
       "context": "/settings 显示提示说明"
     },
     {
-      "offset": "0x04601bea",
+      "offset": "0x0465688a",
       "en": "Dictate a prompt or talk with the agent by voice",
       "zh": "通过语音听写提示词或与代理对话",
       "context": "/voice 命令说明"
     },
     {
-      "offset": "0x04603bca",
+      "offset": "0x0465892a",
       "en": "Submit qualitative feedback to improve the agent",
       "zh": "提交体验反馈，帮助改进代理",
       "context": "/feedback 命令说明"
     },
     {
-      "offset": "0x0460719a",
+      "offset": "0x0465beca",
       "en": "Manage saved conversations (list, clean, compact)",
       "zh": "管理已保存的对话 (list, clean, compact)",
       "context": "CLI conversations 子命令说明"
     },
     {
-      "offset": "0x0460ce3e",
+      "offset": "0x04661b6e",
       "en": "Start the Agent Client Protocol (ACP) stdio server",
       "zh": "启动 Agent Client Protocol (ACP) stdio 服务器",
       "context": "CLI acp 子命令说明"
     },
     {
-      "offset": "0x0460ced4",
+      "offset": "0x04661c04",
       "en": "Set the agent execution mode for this session (%s)",
       "zh": "设置当前会话的代理执行模式 (%s)",
       "context": "CLI --mode 参数说明"
     },
     {
-      "offset": "0x0460f9fe",
+      "offset": "0x046648be",
       "en": "Configure how you edit the prompt (default or vim)",
       "zh": "提示词编辑方式（default 或 vim）",
       "context": "/settings 编辑器模式说明"
     },
     {
-      "offset": "0x046125bf",
+      "offset": "0x04667321",
       "en": "Run in a sandbox with terminal restrictions enabled",
       "zh": "在启用终端限制的沙箱环境中运行",
       "context": "CLI --sandbox 参数说明"
     },
     {
-      "offset": "0x046197c4",
+      "offset": "0x0466e68e",
       "en": "Run until the specified goal is completely finished.",
       "zh": "持续运行，直到指定目标彻底完成。",
       "context": "/goal 命令说明"
     },
     {
-      "offset": "0x04619b6c",
+      "offset": "0x0466ea6a",
       "en": "Set a model, or run a single prompt on another model",
       "zh": "设置模型，或用其他模型运行单次提示",
       "context": "/model 命令说明"
     },
     {
-      "offset": "0x04619cd8",
+      "offset": "0x0466ebd6",
       "en": "  For Antigravity Business consumption options, see",
       "zh": "  Antigravity Business 消费方式详见",
       "context": "/usage Business 消费说明"
     },
     {
-      "offset": "0x04621104",
+      "offset": "0x0467606d",
       "en": "Output format for print mode (text, json, stream-json)",
       "zh": "打印模式的输出格式 (text, json, stream-json)",
       "context": "CLI --output-format 参数说明"
     },
     {
-      "offset": "0x0462113a",
+      "offset": "0x046760a3",
       "en": "Project ID or project name for the current CLI session",
       "zh": "当前 CLI 会话的项目 ID 或项目名称",
       "context": "CLI --project 参数说明"
     },
     {
-      "offset": "0x04626208",
+      "offset": "0x0467b1a7",
       "en": "Disable slash command and skill expansion in print mode",
       "zh": "在打印模式中禁用斜杠命令与技能展开",
       "context": "CLI --disable-slash-commands 参数说明"
     },
     {
-      "offset": "0x0462623f",
+      "offset": "0x0467b1de",
       "en": "Manage MCP servers (add, remove, list, enable, disable)",
       "zh": "管理 MCP 服务 (add, remove, list, enable, disable)",
       "context": "CLI mcp 子命令说明"
     },
     {
-      "offset": "0x04626fff",
+      "offset": "0x0467bfd5",
       "en": "Show the swarm's members and recent message board posts",
       "zh": "显示蜂群成员与最近的留言板帖子",
       "context": "/swarmboardlive 命令说明"
     },
     {
-      "offset": "0x04628e13",
+      "offset": "0x0467dec5",
       "en": "Group conversations under the workspace they belong to.",
       "zh": "按所属工作区分组显示对话。",
       "context": "/settings 对话选择器按工作区分组选项说明"
     },
     {
-      "offset": "0x0462b03f",
+      "offset": "0x046800f1",
       "en": "Serve this machine's microphone to a CLI on another host",
       "zh": "将本机的麦克风提供给另一台主机上的 CLI",
       "context": "CLI mic-serve 子命令说明"
     },
     {
-      "offset": "0x0462d56f",
+      "offset": "0x04682701",
       "en": "Turn on remote control for this session (off to disable)",
       "zh": "开启当前会话的远程控制 (off 可关闭)",
       "context": "/remote-control 命令说明"
     },
     {
-      "offset": "0x0463262c",
+      "offset": "0x04687789",
       "en": "Ask a side question without interrupting the current task",
       "zh": "提出旁支问题，不中断当前任务",
       "context": "/btw 命令说明"
     },
     {
-      "offset": "0x04632665",
+      "offset": "0x046877c2",
       "en": "Search code in the workspace (usage: /codesearch <query>)",
       "zh": "在工作区搜代码 (用法: /codesearch <query>)",
       "context": "/codesearch 命令说明"
     },
     {
-      "offset": "0x046327bb",
+      "offset": "0x04687918",
       "en": "Allow agent to access files outside workspace directories",
       "zh": "允许代理访问工作区目录之外的文件",
       "context": "/settings 工作区外访问说明"
     },
     {
-      "offset": "0x046348b1",
+      "offset": "0x046899d5",
       "en": "Create a remote connection for the CLI session on start up",
       "zh": "启动时为 CLI 会话创建远程连接",
       "context": "CLI --remote-control 参数说明"
     },
     {
-      "offset": "0x0463495f",
+      "offset": "0x04689abd",
       "en": "Manage plugins (install, uninstall, list, enable, disable)",
       "zh": "管理插件 (install, uninstall, list, enable, disable)",
       "context": "CLI plugin 子命令说明"
     },
     {
-      "offset": "0x04639460",
+      "offset": "0x0468e6a6",
       "en": "Auto-approve all tool permission requests without prompting",
       "zh": "自动批准所有工具权限请求，无需提示",
       "context": "CLI --dangerously-skip-permissions 参数说明"
     },
     {
-      "offset": "0x0463d7ac",
+      "offset": "0x04692ade",
       "en": "Run a single prompt non-interactively and print the response",
       "zh": "以非交互方式运行单条提示词并打印响应",
       "context": "CLI --print 参数说明"
     },
     {
-      "offset": "0x0463d7e8",
+      "offset": "0x04692b1a",
       "en": "Run an initial prompt interactively and continue the session",
       "zh": "交互式运行初始提示词并继续该会话",
       "context": "CLI --prompt-interactive 参数说明"
     },
     {
-      "offset": "0x04640614",
+      "offset": "0x046959fa",
       "en": "Invoke the Boost multi-agent orchestrator for complex tasks.",
       "zh": "调用 Boost 多代理编排器处理复杂任务。",
       "context": "/boost 技能说明"
     },
     {
-      "offset": "0x046408a8",
+      "offset": "0x04695cca",
       "en": "Toggle streaming the model's full thinking in the transcript",
       "zh": "切换在对话记录中流式显示模型完整思考",
       "context": "/thinking 命令说明"
     },
     {
-      "offset": "0x04648c9f",
+      "offset": "0x0469e1f4",
       "en": "Invoke a team of agents to autonomously tackle large projects.",
       "zh": "调用代理团队自主处理大型项目。",
       "context": "/teamwork-preview 命令说明"
     },
     {
-      "offset": "0x04649177",
+      "offset": "0x0469e6cc",
       "en": "Show active subagents and background tasks below the input box",
       "zh": "在输入框下方显示活跃子代理和后台任务",
       "context": "/settings 显示活跃任务说明"
     },
     {
-      "offset": "0x04654d49",
+      "offset": "0x046aa420",
       "en": "Manage, discover, install, uninstall, enable, and disable plugins",
       "zh": "管理、发现、安装、卸载、启用与禁用插件",
       "context": "/plugin 命令说明"
     },
     {
-      "offset": "0x04658b70",
+      "offset": "0x046ae249",
       "en": "Run an instruction on a recurring schedule or as a one-time timer.",
       "zh": "按计划重复运行指令，或设置一次性定时任务。",
       "context": "/schedule 命令说明"
     },
     {
-      "offset": "0x0465c3cf",
+      "offset": "0x046b1aeb",
       "en": "Use your AI credits for model calls once your plan's quota runs out",
       "zh": "套餐额度用完后，使用 AI 点数调用模型",
       "context": "/settings AI 点数说明"
     },
     {
-      "offset": "0x0465dc27",
+      "offset": "0x046b3343",
       "en": "Optional time limit for print mode; 0 waits until the turn completes",
       "zh": "打印模式的可选超时时间；0 表示等待直到轮次完成",
       "context": "CLI --print-timeout 参数说明"
     },
     {
-      "offset": "0x04662e24",
+      "offset": "0x046b8696",
       "en": "Bell + desktop notification on tool confirmation and agent completion",
       "zh": "工具确认和代理完成时响铃并发送桌面通知",
       "context": "/settings 通知说明"
     },
     {
-      "offset": "0x04665d70",
+      "offset": "0x046bb59d",
       "en": "Send into the current turn; the agent reads it after its current step.",
       "zh": "立即发入当前轮次，代理将在当前步骤后读取。",
       "context": "/settings 排队消息立即发送选项说明"
     },
     {
-      "offset": "0x04669257",
+      "offset": "0x046bec75",
       "en": "Shows every tool call, command, and thought in full as the agent works.",
       "zh": "完整展示每次工具调用、命令与思考过程。",
       "context": "/settings 详细度 high 选项说明"
     },
     {
-      "offset": "0x0466a696",
+      "offset": "0x046c00b4",
       "en": "Reasoning effort for the current CLI session (low|medium|high|xhigh|max)",
       "zh": "当前 CLI 会话的推理强度 (low|medium|high|xhigh|max)",
       "context": "CLI --effort 参数帮助说明"
     },
     {
-      "offset": "0x0466c53e",
+      "offset": "0x046c1fa4",
       "en": "Controls whether terminal commands require your approval before running.",
       "zh": "控制终端命令运行前是否需要你的批准。",
       "context": "/settings 工具权限说明"
     },
     {
-      "offset": "0x046746f7",
+      "offset": "0x046ca038",
       "en": "  Use your AI credits to fulfill model requests once you're out of quota.",
       "zh": "  标准额度用完后，使用 AI 点数继续调用模型。",
       "context": "/usage AI 点数说明"
     },
     {
-      "offset": "0x0467d7ad",
+      "offset": "0x046d3141",
       "en": "Compact the conversation now (summarize history to free up the context window).",
       "zh": "立即压缩当前对话（汇总历史记录以释放上下文窗口）。",
       "context": "/compact 命令说明"
     },
     {
-      "offset": "0x0467d7fc",
+      "offset": "0x046d3190",
       "en": "Reflect on recent successes or corrections to capture reusable skills or rules.",
       "zh": "复盘近期成功经验或纠正事项，沉淀可复用技能或规则。",
       "context": "/learn 技能说明"
     },
     {
-      "offset": "0x0467f39d",
+      "offset": "0x046d4e70",
       "en": "Experimental. Invoke the deep agent to plan, build, verify complex coding tasks.",
       "zh": "实验功能：调用深度代理规划、构建并验证复杂编程任务。",
       "context": "/deepagent 命令说明"
     },
     {
-      "offset": "0x046813fb",
+      "offset": "0x046d6e7f",
       "en": "[Teamfood] Invoke a browser with computer-use tools only with experimental model.",
       "zh": "[内部测试] 仅配合实验模型调用带计算机操作工具的浏览器。",
       "context": "/browser-vision 命令说明"
     },
     {
-      "offset": "0x04687c36",
+      "offset": "0x046dd70a",
       "en": "Controls how much detail is shown for the agent's tool calls, commands, and thoughts.",
       "zh": "控制对话中展示代理的工具调用、命令与思考的详细程度。",
       "context": "/settings 详细度说明"
     },
     {
-      "offset": "0x0468a725",
+      "offset": "0x046e02a8",
       "en": "When toggled on, %s collects usage data to help Google enhance performance and features",
       "zh": "启用后，%s 会收集使用数据，帮助 Google 改进性能和功能",
       "context": "/settings 遥测说明"
     },
     {
-      "offset": "0x0468e564",
+      "offset": "0x046e424d",
       "en": "Shows only agent responses and collapses tool activity into a compact token usage summary.",
       "zh": "仅显示代理回复，将工具活动折叠为精简的 token 用量摘要。",
       "context": "/settings 详细度 low 选项说明"
     },
     {
-      "offset": "0x0468f8cb",
+      "offset": "0x046e555c",
       "en": "Choose a color scheme or adaptive light/dark switching based on your terminal's background.",
       "zh": "选择配色方案，或根据终端背景自动在浅色与深色方案间切换。",
       "context": "/settings 配色方案说明"
     },
     {
-      "offset": "0x0469748c",
+      "offset": "0x046ed128",
       "en": "Experimental. Invoke the review agent to audit code changes, surface bugs, and verify correctness.",
       "zh": "实验功能：调用审查代理审计代码变更、排查缺陷并验证正确性。",
       "context": "/review-agent 命令说明"
     },
     {
-      "offset": "0x0469e1dd",
+      "offset": "0x046f4011",
       "en": "Settings for this session only, never saved: a JSON object of settings.json keys, inline or as a file path",
       "zh": "仅限本次会话的临时设置（不保存）：内联 JSON 对象或 settings.json 键文件路径",
       "context": "CLI --settings 参数说明"
     },
     {
-      "offset": "0x0469e951",
+      "offset": "0x046f47ef",
       "en": "Create a branch of the current conversation at this point, optionally specifying a project ID to fork into",
       "zh": "在此处创建当前对话分支，可指定要分叉到的项目 ID",
       "context": "/fork 命令说明"
     },
     {
-      "offset": "0x0469f5c6",
+      "offset": "0x046f5465",
       "en": "Groups related tool calls and thoughts into concise summaries while keeping commands and responses visible.",
       "zh": "将相关工具调用与思考归纳为精简摘要，同时保留命令和回复可见。",
       "context": "/settings 详细度 medium 选项说明"
     },
     {
-      "offset": "0x046a11ff",
+      "offset": "0x046f710d",
       "en": "Copy the last planner response to the clipboard, the n-th with '/copy n', or the /btw answer with '/copy btw'",
       "zh": "将最近规划回复复制到剪贴板；用 '/copy n' 复制第 n 条，用 '/copy btw' 复制 /btw 回复",
       "context": "/copy 命令说明"
     },
     {
-      "offset": "0x046b033a",
+      "offset": "0x04706354",
       "en": "How the /resume picker organizes conversations. Press ctrl+f in the picker to switch view for one session without changing this.",
       "zh": "/resume 选择器组织对话的方式。在选择器中按 ctrl+f 可临时切换本次视图而不改动此设置。",
       "context": "/settings 对话选择器分组说明"
     },
     {
-      "offset": "0x046b4bf0",
+      "offset": "0x0470ac9b",
       "en": "Optional JSON schema string or path to a schema file to enforce structured output (for stream-json, only applicable to the final result)",
       "zh": "可选的 JSON schema 字符串或模式文件路径，用于强制结构化输出（对 stream-json 仅适用于最终结果）",
       "context": "CLI --json-schema 参数说明"
     },
     {
-      "offset": "0x046b6bb0",
+      "offset": "0x0470cbd2",
       "en": "'default': standard behavior. 'accept-edits': auto-approve file edits, prompt for commands. 'plan': research and plan without making changes",
       "zh": "'default': 标准行为；'accept-edits': 自动批准文件编辑，命令仍需确认；'plan': 只调研规划，不作改动",
       "context": "/settings 代理模式说明"
     },
     {
-      "offset": "0x046b7245",
+      "offset": "0x0470d267",
       "en": "Only applies when Editor Mode is set to Vim (no effect in Default mode). When on, Vim editing starts in Insert mode and a bare Enter submits.",
       "zh": "仅在编辑态设为 Vim 时生效（Default 模式下无效）。开启后，Vim 编辑默认进入插入模式，直接按 Enter 提交。",
       "context": "/settings Vim 默认插入说明"
     },
     {
-      "offset": "0x046b9fda",
+      "offset": "0x04710121",
       "en": "Full screen: flicker-free long chats (Shift/Option for native selection). Native terminal: preserves terminal behavior, but may flicker or truncate.",
       "zh": "全屏：长对话不闪烁（Shift/Option 原生选择）。原生终端：保留终端行为，但可能闪烁或截断。",
       "context": "/settings 渲染模式说明"
     },
     {
-      "offset": "0x046c0b5b",
+      "offset": "0x04716b68",
       "en": "Only applies when Color Scheme is adaptive. The scheme to draw with while the terminal's background is dark: a dark scheme, or terminal for the terminal's own colors.",
       "zh": "仅在配色方案设为 adaptive 时生效。终端为深色背景时使用的方案：可选深色方案，或选 terminal 沿用终端原色。",
       "context": "/settings 自适应深色方案说明"
     },
     {
-      "offset": "0x046c0fe5",
+      "offset": "0x04716ff2",
       "en": "Run this session's conversations using remote agents; --project then names a remote project by ID or name, otherwise they open in this machine's default remote project",
       "zh": "使用远程代理运行本次会话的对话；配合 --project 按 ID 或名称指定远程项目，否则在本机默认远程项目中打开",
       "context": "CLI --remote-agent 参数说明"
     },
     {
-      "offset": "0x046c19b2",
+      "offset": "0x047179bf",
       "en": "Only applies when Color Scheme is adaptive. The scheme to draw with while the terminal's background is light: a light scheme, or terminal for the terminal's own colors.",
       "zh": "仅在配色方案设为 adaptive 时生效。终端为浅色背景时使用的方案：可选浅色方案，或选 terminal 沿用终端原色。",
       "context": "/settings 自适应浅色方案说明"
     },
     {
-      "offset": "0x046c2597",
+      "offset": "0x047185a4",
       "en": "Input format for print mode (text, stream-json). stream-json reads one NDJSON message per line from stdin and runs a turn for each; it requires --output-format stream-json",
       "zh": "打印模式的输入格式 (text, stream-json)。stream-json 从 stdin 按行读取 NDJSON 消息并执行交互；需配合 --output-format stream-json",
       "context": "CLI --input-format 参数说明"
     },
     {
-      "offset": "0x046c387a",
+      "offset": "0x04719887",
       "en": "Follows the terminal's background: draws with Color Scheme › Light while it is light and Color Scheme › Dark while it is dark, and switches when the terminal's theme does.",
       "zh": "跟随终端背景自动切换：终端为浅色时使用“配色 › 浅色”，深色时使用“配色 › 深色”，并在终端主题变化时自动切换。",
       "context": "/settings 配色方案 adaptive 选项说明"
     },
     {
-      "offset": "0x046cf968",
+      "offset": "0x04725955",
       "en": "'default': standard behavior. 'accept-edits': auto-approve file edits, prompt for commands. 'auto': auto-approve edits and safe commands, prompt on irreversible actions. 'plan': research and plan without making changes",
       "zh": "'default': 标准行为；'accept-edits': 自动批准文件编辑，命令仍需确认；'auto': 自动批准编辑与安全命令，不可逆操作仍需确认；'plan': 只调研规划，不作改动",
       "context": "/settings 代理模式说明（含 auto 分支）"
     },
     {
-      "offset": "0x046d6866",
+      "offset": "0x0472c777",
       "en": "Specifies Agent's behavior when asking for review on artifacts. 'always proceeds': Agent never asks (maximizes autonomy, risk of unsafe content). 'agent decides': Agent decides based on complexity. 'asks for review': Agent always asks for review.",
       "zh": "指定代理请求产物审查的方式。'always proceeds': 从不询问（自主性最高，存在不安全内容风险）；'agent decides': 代理按复杂度决定；'asks for review': 始终请求审查。",
       "context": "/settings 产物审查说明"
     },
     {
-      "offset": "0x046e332b",
+      "offset": "0x04739477",
       "en": "When enabled, releasing a mouse text selection copies it to the system clipboard. Only active in alt-screen mode.",
       "zh": "启用后，松开鼠标文本选择即复制到系统剪贴板。仅在全屏模式下生效。",
       "context": "/settings 选择复制说明"
     },
     {
-      "offset": "0x0477bdc4",
+      "offset": "0x047cb156",
       "en": "description: >-\n  ONLY for the coordinator of an active /swarm session. What the coordinator\n  writes so the Swarm UI's Overview can show the swarm's goal, its groups of\n  work and a screenshot timeline; load it before you brief and add the first\n  workers. Outside /swarm, do not load this.",
       "zh": "description: >-\n  仅限活跃 /swarm 会话的协调员使用。用于编写 Swarm UI 总览页展示的蜂群目标、\n  工作分组与截图时间线；在向首批工作代理下发简报并加入前加载。\n  非 /swarm 场景请勿加载。",
       "context": "/swarm_pane 技能说明"
     },
     {
-      "offset": "0x0480c0e9",
+      "offset": "0x04858ae9",
       "en": "Provides a comprehensive guide, quick reference, and sitemap for Google Antigravity (AGY), including the Antigravity CLI (agy), Antigravity 2.0, Antigravity IDE, Python SDK, slash commands, keybindings, and customizations (skills, rules, MCP, sidecars). Activate this skill when the user asks questions about how to use, configure, or customize Antigravity, AGY, the agy CLI, the Antigravity IDE, or Antigravity 2.0.",
       "zh": "提供 Google Antigravity（AGY）的完整指南、快速参考和导航，涵盖 Antigravity CLI（agy）、Antigravity 2.0、Antigravity IDE、Python SDK、斜杠命令、快捷键及自定义功能（技能、规则、MCP、sidecar）。当用户询问如何使用、配置或自定义 Antigravity、AGY、agy CLI、Antigravity IDE 或 Antigravity 2.0 时启用此技能。",
       "context": "/antigravity-guide 技能说明"
     },
     {
-      "offset": "0x0480ecbb",
+      "offset": "0x0485b6bb",
       "en": "description: Discover UI plugin panels relevant to the current task and surface a one-click pill in chat to open (toggle) them in the side pane. Use when a running UI plugin's panel would help with what the user is doing, or right after the user enables a new UI plugin pane and a shortcut to open it is handy.",
       "zh": "description: 发现与当前任务相关的 UI 插件面板，并在对话中呈现一键胶囊按钮以便在侧边栏打开（切换）该面板。当运行中的 UI 插件面板有助于用户当前工作，或用户刚启用新 UI 插件面板需要便捷快捷方式时使用。",
       "context": "/ui-plugin-navigation 技能说明"
     },
     {
-      "offset": "0x0489cdad",
+      "offset": "0x048e80d1",
       "en": "Comprehensive guide and reference for the Antigravity Customization System.",
       "zh": "Antigravity 自定义系统完整指南与参考。",
       "context": "/agy-customizations 技能说明第一行"
     },
     {
-      "offset": "0x0489cdfb",
+      "offset": "0x048e811f",
       "en": "Use to explain how customizations work, their loading priority, discovery mechanisms,",
       "zh": "介绍自定义机制、加载优先级和发现方式，",
       "context": "/agy-customizations 技能说明第二行"
     },
     {
-      "offset": "0x0489ce53",
+      "offset": "0x048e8177",
       "en": "and to guide the creation of skills, rules, plugins, hooks, and MCP servers.",
       "zh": "并指导创建技能、规则、插件、钩子及 MCP 服务器。",
       "context": "/agy-customizations 技能说明第三行"
     },
     {
-      "offset": "0x048ad90a",
+      "offset": "0x048f8c2e",
       "en": "description: >-\n  ONLY for the native-swarm worker whose brief says it is the monitor. On a\n  timer, it checks whether the whole swarm has stalled and calls on the one\n  member who can unstick it. Coordinators and other workers: do not load this.",
       "zh": "description: >-\n  仅适用于在任务简报中指定为监控员（monitor）的 native-swarm 工作代理。定时检查\n  整个蜂群是否停滞，并唤醒能解除阻塞的成员。协调员及其他工作代理：请勿加载此技能。",
       "context": "/swarm_monitor 技能说明"
     },
     {
-      "offset": "0x048b3626",
+      "offset": "0x048fe94a",
       "en": "Automatically migrate legacy workflows to modern skills across global and workspace configurations. Scans for existing workflows, creates target SKILL.md files, and safely archives old workflow files.",
       "zh": "自动将旧工作流迁移为现代技能（支持全局与工作区配置）。扫描现有工作流，创建目标 SKILL.md 文件，并安全归档旧工作流。",
       "context": "/migrate-workflows 技能说明"
     },
     {
-      "offset": "0x0490b335",
+      "offset": "0x04959d07",
       "en": "description: >-\n  Manage local Antigravity conversations programmatically over HTTP+JSON:\n  create a new conversation (with an optional initial prompt), list\n  conversations, read conversation metadata and run state, rename, archive,\n  pin, star, tag, or group conversations, and delete conversations. Use when\n  the user asks to list, rename, pin, star, archive, delete, or start\n  conversations, including the current one, or when a script, plugin, or\n  automation needs to manage conversations outside of subagent tool calls.",
       "zh": "description: >-\n  通过 HTTP+JSON 以编程方式管理本地 Antigravity 对话：创建新对话（可选初始提示）、\n  列出对话、读取对话元数据与运行状态，以及重命名、归档、置顶、星标、打标签、分组或删除对话。\n  当用户要求列出、重命名、置顶、星标、归档、删除或发起对话（含当前对话），\n  或脚本、插件与自动化需在子代理工具调用之外管理对话时使用。",
       "context": "/conversations 技能说明"
     },
     {
-      "offset": "0x0492015b",
+      "offset": "0x04970948",
       "en": "How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill when you want to show the user diagrams, data visualizations, interactive controls, educational walkthroughs, or any rich visual content beyond plain text and markdown.",
       "zh": "在聊天中内联渲染丰富的交互式 HTML 组件，或作为独立产物展示。当你需要向用户呈现图表、数据可视化、交互控件、教学演示，或任何超越纯文本和 Markdown 的丰富视觉内容时使用此技能。",
       "context": "/generative_ui 技能说明"
     },
     {
-      "offset": "0x0492e06f",
+      "offset": "0x0497e85c",
       "en": "description: Guidelines for interacting with GitHub and request permissions from the user when commands fail due to restrictions in the agent environment.",
       "zh": "description: 与 GitHub 交互的操作指南；当命令因代理环境的权限限制而失败时，向用户请求授权。",
       "context": "/permissioned-github 技能说明"
     },
     {
-      "offset": "0x04978f5a",
+      "offset": "0x049d8be2",
       "en": "description: >-\n  How to write and run a dynamic workflow script with the `run_workflow` tool:\n  a Python script that orchestrates many agents with `agent`, `parallel`,\n  `pipeline`, and `phase`. Use when a task splits into many\n  independent or staged pieces of agent work (fan out over files, modules,\n  bugs, or review angles, then aggregate), or when the user asks for a\n  workflow. Don't use for a single delegated task (use a subagent) or for\n  legacy workflow files (see migrate-workflows).",
       "zh": "description: >-\n  如何使用 `run_workflow` 工具编写并运行动态工作流脚本：\n  即使用 `agent`、`parallel`、`pipeline` 和 `phase` 编排多个代理的 Python 脚本。当任务拆分为多个\n  独立或分阶段的代理工作（在文件、模块、缺陷或审查维度上扇出，然后汇总），或用户要求执行工作流时使用。\n  勿用于单个委派任务（请使用 subagent）或旧版工作流文件（参见 migrate-workflows）。",
       "context": "/run-workflow 技能说明"
     },
     {
-      "offset": "0x049882c9",
+      "offset": "0x049d6300",
       "en": "description: Migrates the user's MCP servers, skills, slash commands, subagents, and instruction files from other coding agents (Claude Code, Codex, Cursor, Gemini CLI) into one new Antigravity plugin. Use when the user wants to bring over, import, or migrate their setup or config from another agent or tool. Don't use for installing Marketplace plugins or authoring a new plugin from scratch (use the plugin skill).",
       "zh": "description: 将用户的 MCP 服务器、技能、斜杠命令、子代理及指令文件从其他编程代理（Claude Code、Codex、Cursor、Gemini CLI）迁移至一个全新的 Antigravity 插件中。当用户希望从其他代理或工具引入、导入或迁移配置或环境时使用。勿用于安装插件市场中的插件或从零编写新插件（请使用 plugin 技能）。",
       "context": "/migrate-agent-settings 技能说明"
     },
     {
-      "offset": "0x049a5d15",
+      "offset": "0x049f9231",
       "en": "description: >-\n  ONLY for the native-swarm worker whose brief says it is the narrator. It\n  watches the board and keeps the facts behind the user's Overview\n  (view.json) current. Coordinators and other workers: do not load this.",
       "zh": "description: >-\n  仅限简报指定为解说员（narrator）的 native-swarm 工作代理。监控留言板\n  并实时更新用户总览视图数据（view.json）。协调员及其他工作代理：请勿加载。",
       "context": "/swarm_narrator 技能说明"
     },
     {
-      "offset": "0x049ca015",
+      "offset": "0x04a1d531",
       "en": "description: Interactive guide to design and create a scheduled background automation. Use this skill when the user wants to create an automated or recurring scheduled task (e.g. \"summarize my emails every morning\", \"every Monday send me a to-do list\"). Also triggered by the /automation slash command.",
       "zh": "description: 设计和创建定时后台自动化任务的交互式指南。当用户想要创建自动化或定期执行的计划任务时使用此技能（例如「每天早上汇总我的邮件」「每周一发给我一份待办清单」）。也可通过 /automation 斜杠命令触发。",
       "context": "/automation 技能说明"
     },
     {
-      "offset": "0x049cd3c7",
+      "offset": "0x04a27204",
       "en": "description: >-\n  Build, package, and debug MCP Apps for Antigravity: MCP server tools whose\n  results render as interactive UI in the conversation, in the side pane, or\n  full-page from the sidebar. Use when adding a UI to an MCP tool, building or\n  theming the app itself, packaging it as a plugin, or debugging an app that\n  doesn't render or behave as expected.",
       "zh": "description: >-\n  为 Antigravity 构建、打包和调试 MCP 应用：将 MCP 服务器工具的结果渲染为\n  对话内、侧边栏面板或侧栏全页的交互式 UI。适用于为 MCP 工具添加 UI、\n  构建或定制应用主题、将其打包为插件，或调试未按预期渲染或运行的应用。",
       "context": "/mcp-app-development 技能说明"
     },
     {
-      "offset": "0x04a3e27c",
+      "offset": "0x04a8d79a",
       "en": "description: How to manage and create plugins — namespaced bundles of skills, agents, rules, MCP servers and hooks that install, enable and disable as a single unit. Use this skill when the user wants to enable, disable, install or uninstall a plugin, when they want to create a new plugin, or when a new customization should be packaged into a plugin rather than left loose. Also triggered by the /plugin slash command. Don't use for the underlying customization system itself — discovery roots, loading priority, or authoring a standalone skill, agent, rule, hook or MCP server outside a plugin; see the customizations guide skill for those.",
       "zh": "description: 管理与创建插件（将技能、代理、规则、MCP 服务器和钩子打包为带命名空间的单一单元进行安装、启用与禁用）。当用户想要启用、禁用、安装或卸载插件，想要创建新插件，或将新的自定义功能打包为插件时使用此技能。也可通过 /plugin 斜杠命令触发。勿用于底层自定义系统本身（发现根目录、加载优先级，或在插件外部编写独立技能、代理、规则、钩子或 MCP 服务器；此类需求请参阅自定义指南技能）。",
       "context": "/plugin 技能说明"
     },
     {
-      "offset": "0x04abfb33",
+      "offset": "0x04b139fe",
       "en": "description: >-\n  (Preview & Quota Heavy) Run a swarm: several agents working in parallel on\n  one task, each in its own conversation, collaborating through a shared\n  message board. Use when the work splits into pieces that can be done at the\n  same time, or when a second pair of eyes should check the first pair's work.",
       "zh": "description: >-\n  （预览版且消耗大量配额）运行蜂群（swarm）：多个代理在各自会话中并行执行同一任务，\n  并通过共享留言板协同作业。适用于任务可拆分为并行环节，\n  或需要第二双眼睛复核校验的场景。",
       "context": "/swarm (native_swarm) 技能说明"
     },
     {
-      "offset": "0x046675c6",
+      "offset": "0x046bcdf3",
       "en": "Connect this machine to web/mobile Remote Control (start, status, stop)",
       "zh": "将本机接入网页/移动端 Remote Control (start, status, stop)",
       "context": "CLI remote-control 子命令说明"
