@@ -166,6 +166,7 @@ class ManifestContractTests(unittest.TestCase):
             "Show Feedback Survey",
             "Show Tips",
             "Tool Permission",
+            "Usage Indicators",
             "Use AI Credits",
             "Verbosity",
         }
@@ -177,7 +178,7 @@ class ManifestContractTests(unittest.TestCase):
         }
 
         self.assertTrue(labels.issubset(settings_items))
-        self.assertEqual(len(descriptions), 31)
+        self.assertEqual(len(descriptions), 36)
         self.assertIn("asks for review", settings_items)
         self.assertIn("native terminal (inline)", settings_items)
         self.assertIn("Save", settings_items)
@@ -213,6 +214,7 @@ class ManifestContractTests(unittest.TestCase):
         self.assertIn("/conversations 技能说明", contexts)
         self.assertIn("/thinking 命令说明", contexts)
         self.assertIn("/theme 命令说明", contexts)
+        self.assertIn("/upgrade 命令说明", contexts)
 
         skill_manifest = json.loads((ROOT / "i18n" / "skill-translations.json").read_text())
         skill_paths = {item["path"] for item in skill_manifest["patches"]}
@@ -220,6 +222,7 @@ class ManifestContractTests(unittest.TestCase):
         self.assertIn("skills/generative_ui/SKILL.md", skill_paths)
         self.assertIn("skills/permissioned-github/SKILL.md", skill_paths)
         self.assertIn("skills/native_swarm/SKILL.md", skill_paths)
+        self.assertIn("skills/native_swarm_sizing/SKILL.md", skill_paths)
         self.assertIn("skills/swarm_pane/SKILL.md", skill_paths)
         self.assertIn("skills/conversations/SKILL.md", skill_paths)
 
