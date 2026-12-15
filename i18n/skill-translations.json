@@ -12,8 +12,8 @@
     },
     {
       "path": "skills/antigravity_guide/SKILL.md",
-      "en": "description: Provides a comprehensive guide, quick reference, and sitemap for Google Antigravity (AGY), including the Antigravity CLI (agy), Antigravity 2.0, Antigravity IDE, Python SDK, slash commands, keybindings, and customizations (skills, rules, MCP, sidecars). Activate this skill when the user asks questions about how to use, configure, or customize Antigravity, AGY, the agy CLI, the Antigravity IDE, or Antigravity 2.0.",
-      "zh": "description: 提供 Google Antigravity（AGY）的完整指南、快速参考和导航，涵盖 Antigravity CLI（agy）、Antigravity 2.0、Antigravity IDE、Python SDK、斜杠命令、快捷键及自定义功能（技能、规则、MCP、sidecar）。当用户询问如何使用、配置或自定义 Antigravity、AGY、agy CLI、Antigravity IDE 或 Antigravity 2.0 时启用此技能。",
+      "en": "description: >-\n  Guide and live docs workflow for Google Antigravity (AGY, `agy` CLI, App,\n  IDE, extensions, Python SDK). Activate for questions on Antigravity features,\n  models, sign-in, plans, Google Workspace, Gemini for business (Team Standard\n  and Team Premium), pay-as-you-go (PAYG), pricing, billing, quotas, AI credits,\n  upgrades, releases, or customizations—including short names (\"Neon\", \"Carbon\",\n  \"Hydrogen\", \"Orchestrator\") when asking about models or plans, not unrelated\n  products like Neon Postgres.",
+      "zh": "description: >-\n  Google Antigravity（AGY、`agy` CLI、App、IDE、扩展、Python SDK）指南与实时文档工作流。\n  适用于 Antigravity 功能、模型、登录、套餐、Google Workspace、Gemini for business（Team\n  Standard 和 Team Premium）、按量付费（PAYG）、定价、账单、额度、AI 点数、升级、发布或\n  自定义功能相关问题——包括询问模型或套餐时的简称（\"Neon\"、\"Carbon\"、\"Hydrogen\"、\n  \"Orchestrator\"），勿用于 Neon Postgres 等无关产品。",
       "context": "/antigravity-guide 右侧说明"
     },
     {
@@ -111,6 +111,18 @@
       "en": "description: >-\n  (Preview & Quota Heavy) Run a swarm: several agents working in parallel on\n  one task, each in its own conversation, collaborating through a shared\n  message board. Use when the work splits into pieces that can be done at the\n  same time, or when a second pair of eyes should check the first pair's work.",
       "zh": "description: >-\n  （预览版且消耗大量配额）运行蜂群（swarm）：多个代理在各自会话中并行执行同一任务，\n  并通过共享留言板协同作业。适用于任务可拆分为并行环节，\n  或需要第二双眼睛复核校验的场景。",
       "context": "/native_swarm_sizing 右侧说明"
+    },
+    {
+      "path": "skills/document_deliverables/SKILL.md",
+      "en": "description: >-\n  Produces and verifies spreadsheets (.xlsx), documents (.docx), slide decks\n  (.pptx), and PDFs (.pdf). Use when creating, editing, or filling .xlsx,\n  .docx, .pptx, or .pdf files. Don't use for plain Markdown, source code,\n  JSON/CSV/YAML data files, or interactive HTML widgets.",
+      "zh": "description: >-\n  生成并校验电子表格（.xlsx）、文档（.docx）、幻灯片（.pptx）和 PDF（.pdf）。\n  适用于创建、编辑或填写 .xlsx、.docx、.pptx 或 .pdf 文件。不适用于纯 Markdown、\n  源代码、JSON/CSV/YAML 数据文件或交互式 HTML 组件。",
+      "context": "/document_deliverables 右侧说明"
+    },
+    {
+      "path": "skills/theme/SKILL.md",
+      "en": "description: >-\n  Create, customize, and package UI theme plugins (color palettes, syntax\n  highlighting, and optional Home and Chat wallpapers). Use when the user types\n  /theme or asks to create, make, customize, change, tune, or fix a UI theme,\n  restyle how the app looks, pick custom colors, or add a Home or Chat\n  wallpaper. Don't use for general plugin lifecycle (use plugin) or styling\n  standalone web apps.",
+      "zh": "description: >-\n  创建、自定义并打包 UI 主题插件（配色方案、语法高亮，以及可选的 Home 和 Chat 壁纸）。\n  当用户输入 /theme，或要求创建、制作、自定义、更换、调整或修复 UI 主题、重设应用\n  外观、选择自定义配色，或添加 Home 或 Chat 壁纸时使用。不适用于一般插件生命周期\n  （请用 plugin）或为独立 Web 应用设置样式。",
+      "context": "/theme 右侧说明"
     }
   ]
 }
