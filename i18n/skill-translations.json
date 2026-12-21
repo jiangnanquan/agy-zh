@@ -123,6 +123,12 @@
       "en": "description: >-\n  Create, customize, and package UI theme plugins (color palettes, syntax\n  highlighting, and optional Home and Chat wallpapers). Use when the user types\n  /theme or asks to create, make, customize, change, tune, or fix a UI theme,\n  restyle how the app looks, pick custom colors, or add a Home or Chat\n  wallpaper. Don't use for general plugin lifecycle (use plugin) or styling\n  standalone web apps.",
       "zh": "description: >-\n  创建、自定义并打包 UI 主题插件（配色方案、语法高亮，以及可选的 Home 和 Chat 壁纸）。\n  当用户输入 /theme，或要求创建、制作、自定义、更换、调整或修复 UI 主题、重设应用\n  外观、选择自定义配色，或添加 Home 或 Chat 壁纸时使用。不适用于一般插件生命周期\n  （请用 plugin）或为独立 Web 应用设置样式。",
       "context": "/theme 右侧说明"
+    },
+    {
+      "path": "skills/memory/SKILL.md",
+      "en": "description: Review, understand, update, or delete what the agent remembers across chats.",
+      "zh": "description: 查看、理解、更新或删除代理在跨会话中记住的内容。",
+      "context": "/memory 右侧说明"
     }
   ]
 }
